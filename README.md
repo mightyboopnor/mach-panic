@@ -9,7 +9,7 @@ You fly a jet that turns into a mech in an instant. Dodge everything, get close,
 ## Download
 
 - **Windows:** [mach-panic-windows.zip](https://github.com/mightyboopnor/mach-panic/raw/main/downloads/mach-panic-windows.zip)
-- **Mac (Apple chip or Intel):** [mach-panic-mac.zip](https://github.com/mightyboopnor/mach-panic/raw/main/downloads/mach-panic-mac.zip). This version hasn't been tried on a Mac yet.
+- **Mac (Apple chip or Intel):** [mach-panic-mac.zip](https://github.com/mightyboopnor/mach-panic/raw/main/downloads/mach-panic-mac.zip). It starts on a Mac with an M4 chip, but nobody has played it on a Mac yet.
 
 ## Start it on Windows
 
