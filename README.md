@@ -11,6 +11,8 @@ You fly a jet that turns into a mech in an instant. Dodge everything, get close,
 - **Windows:** [mach-panic-windows.zip](https://github.com/mightyboopnor/mach-panic/raw/main/downloads/mach-panic-windows.zip)
 - **Mac (Apple chip or Intel):** [mach-panic-mac.zip](https://github.com/mightyboopnor/mach-panic/raw/main/downloads/mach-panic-mac.zip). It starts on a Mac with an M4 chip, but nobody has played it on a Mac yet.
 
+Updated January 1, 2027 (build 5).
+
 ## Start it on Windows
 
 1. Right-click the ZIP and choose **Extract All**.
@@ -45,7 +47,7 @@ An Xbox-style controller works too.
 
 **One trick to try:** in the jet, dive at the ground and change to the mech just above it.
 
-![The jet flying between striped purple rocks over a bright sea](pictures/beach.jpg)
+![The jet flying over palm islands and striped purple rocks](pictures/beach.jpg)
 
 ![The jet about to fly through a spinning wheel in space](pictures/station.jpg)
 
