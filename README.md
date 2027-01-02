@@ -11,12 +11,12 @@ You fly a jet that turns into a mech in an instant. Dodge everything, get close,
 - **Windows:** [mach-panic-windows.zip](https://github.com/mightyboopnor/mach-panic/raw/main/downloads/mach-panic-windows.zip)
 - **Mac (Apple chip or Intel):** [mach-panic-mac.zip](https://github.com/mightyboopnor/mach-panic/raw/main/downloads/mach-panic-mac.zip). It starts on a Mac with an M4 chip, but nobody has played it on a Mac yet.
 
-Updated January 1, 2027 (build 7).
+Updated January 1, 2027 (build 16).
 
 ## Start it on Windows
 
 1. Right-click the ZIP and choose **Extract All**.
-2. Open the `mach-panic` folder and run `mach-panic.exe`. Keep the `.pck` file beside it.
+2. Open the `mach-panic` folder and run `mach-panic.exe`. Keep the other files beside it.
 3. Windows may say "Windows protected your PC", because the game isn't signed with a paid certificate. Click **More info**, then **Run anyway**.
 
 ## Start it on a Mac
@@ -36,14 +36,16 @@ An Xbox-style controller works too.
 | Steer or aim | Mouse | Right stick |
 | Jet: faster or slower. Mech: walk | W A S D | Left stick |
 | Shoot | Left click | RT |
-| Special: the jet paints enemies while you hold, and fires missiles when you let go. The mech's changes by mission | Right click | LT |
+| Homing missiles: hold to mark enemies, let go to fire | Right click | LT |
 | Change between jet and mech | F | Y |
-| Boost (jet) or jump (mech) | Space | A |
+| Boost (jet), or jump and hover (mech) | Space | A |
 | Dodge left or right | Q or E | LB or RB |
-| Air brake (jet) or blade (mech) | Shift | B |
-| Move the nearest glowing block | R | X |
-| Ram | C | Left stick click |
+| Air brake (jet). Blade, or throw cover (mech) | Shift | B |
+| Restore or raise cover (mech) | R | X |
+| Ram (mech) | C | Left stick click |
 | Pause | Esc | Menu (Start) |
+
+You can change the buttons, sound and graphics under **Settings**.
 
 **One trick to try:** in the jet, dive at the ground and change to the mech just above it.
 
